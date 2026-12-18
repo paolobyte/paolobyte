@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1219" height="440" viewBox="0 0 1219 440" role="img" aria-label="Areas of expertise">
+<rect width="1219" height="440" fill="#0d0f13"/>
+<rect x="6" y="6" width="394" height="198" rx="14" fill="#0d0f13" stroke="#dde1e8" stroke-width="2"/>
+<rect x="23" y="36" width="64" height="64" rx="11" fill="#171a20" stroke="#bfc6d0" stroke-width="2"/>
+<text x="55" y="82" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold" fill="#eef0f4">&lt;&gt;</text>
+<text x="105" y="68" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#f5f6f9">ROUTING &amp; CORE</text>
+<text x="33" y="136" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">BGP · OSPF · MPLS · VPLS</text>
+<text x="33" y="163" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">VRF · QoS</text>
+<rect x="411" y="6" width="394" height="198" rx="14" fill="#0d0f13" stroke="#dde1e8" stroke-width="2"/>
+<rect x="428" y="36" width="64" height="64" rx="11" fill="#171a20" stroke="#bfc6d0" stroke-width="2"/>
+<text x="460" y="82" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold" fill="#eef0f4">~&gt;</text>
+<text x="510" y="68" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#f5f6f9">ACCESS NETWORK</text>
+<text x="438" y="136" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">GPON · OLT/ONT · PPPoE</text>
+<text x="438" y="163" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">CGNAT · QoS</text>
+<rect x="816" y="6" width="394" height="198" rx="14" fill="#0d0f13" stroke="#dde1e8" stroke-width="2"/>
+<rect x="833" y="36" width="64" height="64" rx="11" fill="#171a20" stroke="#bfc6d0" stroke-width="2"/>
+<text x="865" y="82" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold" fill="#eef0f4">[]</text>
+<text x="915" y="68" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#f5f6f9">INFRASTRUCTURE</text>
+<text x="843" y="136" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">Linux · VMware · Proxmox</text>
+<text x="843" y="163" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">Docker · Virtualization</text>
+<rect x="6" y="220" width="394" height="198" rx="14" fill="#0d0f13" stroke="#dde1e8" stroke-width="2"/>
+<rect x="23" y="250" width="64" height="64" rx="11" fill="#171a20" stroke="#bfc6d0" stroke-width="2"/>
+<text x="55" y="296" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold" fill="#eef0f4">##</text>
+<text x="105" y="282" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#f5f6f9">OBSERVABILITY &amp; TELEMETRY</text>
+<text x="33" y="350" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">Grafana · Prometheus · Telegraf</text>
+<text x="33" y="377" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">Monitoring · Alerting</text>
+<rect x="411" y="220" width="394" height="198" rx="14" fill="#0d0f13" stroke="#dde1e8" stroke-width="2"/>
+<rect x="428" y="250" width="64" height="64" rx="11" fill="#171a20" stroke="#bfc6d0" stroke-width="2"/>
+<text x="460" y="296" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold" fill="#eef0f4">@</text>
+<text x="510" y="282" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#f5f6f9">IP SERVICES</text>
+<text x="438" y="350" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">DNS · IPv6 · IPAM</text>
+<text x="438" y="377" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">DHCP · NAT</text>
+<rect x="816" y="220" width="394" height="198" rx="14" fill="#0d0f13" stroke="#dde1e8" stroke-width="2"/>
+<rect x="833" y="250" width="64" height="64" rx="11" fill="#171a20" stroke="#bfc6d0" stroke-width="2"/>
+<text x="865" y="296" font-family="monospace" font-size="25" text-anchor="middle" font-weight="bold" fill="#eef0f4">!</text>
+<text x="915" y="282" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#f5f6f9">SECURITY</text>
+<text x="843" y="350" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">Firewalling · VPN · IPsec</text>
+<text x="843" y="377" font-family="Arial,sans-serif" font-size="20" fill="#c6cbd3">Access Control · Cyber Ops</text>
+</svg>
